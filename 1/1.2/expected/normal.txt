@@ -1,0 +1,1 @@
+Частоты: AA=3, AC=3, CG=2, GT=2, TA=1. Equal to sequential: true.
