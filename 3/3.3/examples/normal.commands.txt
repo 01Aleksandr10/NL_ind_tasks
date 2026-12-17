@@ -1,0 +1,5 @@
+show
+set volume 70
+set enabled false
+save
+cancel

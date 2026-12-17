@@ -1,0 +1,3 @@
+set volume 1
+save
+cancel

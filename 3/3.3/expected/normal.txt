@@ -1,0 +1,1 @@
+В копии config.cfg: volume=70 и enabled=false. Комментарий и unknown_mode=keep сохранены; config.cfg.bak.1 содержит исходник.

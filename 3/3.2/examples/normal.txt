@@ -1,0 +1,10 @@
+Текст вне блока
+@@BEGIN alpha
+Первая строка
+Вторая строка
+@@END alpha
+@@BEGIN beta
+@@END beta
+@@BEGIN gamma
+Не выбираем этот блок
+@@END gamma

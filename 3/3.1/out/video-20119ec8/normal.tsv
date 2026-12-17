@@ -1,0 +1,4 @@
+left_id	right_id	decision
+b	c	1
+c	a	=
+b	a	skip

@@ -1,0 +1,1 @@
+alpha — 0 lines; успешно создаётся пустой alpha.txt.

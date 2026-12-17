@@ -1,0 +1,1 @@
+ERROR: Unclosed block alpha. Остаётся alpha.incomplete, но готового alpha.txt нет.
